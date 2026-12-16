@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1311">
+<title>Hemp Ban Tracker</title>
+<meta name="description" content="Plain-language tracker of federal and state hemp THC laws, and the reaction to them.">
+<style>
+:root{--bg:#0f1311;--panel:#171c19;--panel2:#1e2521;--line:rgba(255,255,255,.09);--text:#e9ece8;--mute:#9aa39c;
+  --leaf:#6fbf73;--leaf-soft:rgba(111,191,115,.14);--warn:#e0a24a;--bad:#e2765f;--ice:#8fb3d9;--purple:#b59ad9;--radius:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--leaf)}
+header{padding:calc(18px + env(safe-area-inset-top)) 16px 12px;max-width:860px;margin:0 auto}
+h1{margin:0;font-size:26px;letter-spacing:-.01em}
+.asof{color:var(--mute);font-size:14px;margin-top:4px}
+.headline{margin:14px 0 0;font-size:17px;padding:14px;border-radius:var(--radius);background:var(--leaf-soft);border:1px solid rgba(111,191,115,.3)}
+nav{position:sticky;top:0;z-index:5;background:rgba(15,19,17,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .in{max-width:860px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav .in::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--text);font-size:14px;padding:7px 12px;border-radius:999px;background:var(--panel2);border:1px solid var(--line)}
+nav a.on{background:var(--leaf);color:#0f1311;border-color:var(--leaf)}
+main{max-width:860px;margin:0 auto;padding:8px 16px 60px}
+section{scroll-margin-top:64px;margin-top:22px}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 8px;color:var(--mute);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:10px 0}
+.lead{margin:0 0 6px}
+dl{margin:0}
+.item{padding:10px 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:0;padding-top:0}
+.item b{display:block;margin-bottom:2px}
+.muted{color:var(--mute);font-size:14px}
+.tl{display:grid;grid-template-columns:112px 1fr;gap:4px 12px}
+.tl .d{color:var(--leaf);font-weight:600;font-size:14px;padding-top:2px}
+.bill .who{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{font:inherit;font-size:14px;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
+.chip.on{background:var(--text);color:#0f1311}
+input[type=search]{width:100%;font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.st{display:flex;gap:10px;align-items:flex-start}
+.st .nm{min-width:110px;font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-top:4px}
+.t-follow{background:rgba(226,118,95,.16);color:var(--bad)}
+.t-strict{background:rgba(181,154,217,.16);color:var(--purple)}
+.t-own{background:rgba(111,191,115,.16);color:var(--leaf)}
+.t-split{background:rgba(224,162,74,.16);color:var(--warn)}
+.t-quiet{background:rgba(255,255,255,.08);color:var(--mute)}
+.t-bill{background:rgba(143,179,217,.16);color:var(--ice)}
+.legend .item{display:flex;gap:10px;align-items:baseline}
+.note{border-left:3px solid var(--warn);padding:10px 12px;background:rgba(224,162,74,.08);border-radius:0 10px 10px 0;margin:12px 0}
+.two{display:grid;gap:10px}
+@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
+.side-h{font-weight:700;margin-bottom:6px}
+.sources li{margin:6px 0}
+footer{color:var(--mute);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Hemp Ban Tracker</h1>
+  <div class="asof" id="asof"></div>
+  <p class="headline" id="headline"></p>
+</header>
+<nav><div class="in" id="nav">
+  <a href="#summary">Summary</a><a href="#federal">Federal</a><a href="#states">States</a><a href="#florida">Florida</a>
+  <a href="#reaction">Reaction</a><a href="#courts">Courts</a><a href="#watch">What's next</a><a href="#sources">Sources</a>
+</div></nav>
+<main>
+  <section id="summary"><h2>The short version</h2><div class="card" id="bottom"></div></section>
+
+  <section id="federal"><h2>Federal</h2>
+    <div class="card"><h3 style="margin-top:0">What the law does</h3><div id="fedRules"></div><p class="muted" id="fedNote"></p></div>
+    <div class="card"><h3 style="margin-top:0">Timeline</h3><div class="tl" id="fedTl"></div></div>
+    <div class="card"><h3 style="margin-top:0">Bills to delay, repeal or replace it</h3><p class="muted">All still in committee.</p><div id="bills"></div></div>
+    <div class="card" id="fedMore"></div>
+  </section>
+
+  <section id="states"><h2>States</h2>
+    <p class="lead">States now fall into a few camps. Tap one to filter.</p>
+    <div class="chips" id="stChips"></div>
+    <input type="search" id="stSearch" placeholder="Search a state" aria-label="Search a state">
+    <div class="card" id="stList"></div>
+    <p class="muted" id="stNote"></p>
+  </section>
+
+  <section id="florida"><h2>Florida close-up</h2>
+    <p class="lead" id="flLead"></p>
+    <div class="card" id="flPoints"></div>
+    <div class="note" id="flDisputed"></div>
+  </section>
+
+  <section id="reaction"><h2>Public opinion and backlash</h2>
+    <p class="lead" id="pollsNote"></p>
+    <div class="card" id="polls"></div>
+    <div class="two">
+      <div class="card"><div class="side-h">Pushing back on the ban</div><div id="against"></div></div>
+      <div class="card"><div class="side-h">Backing the ban</div><div id="for"></div></div>
+    </div>
+  </section>
+
+  <section id="courts"><h2>Lawsuits</h2><p class="lead" id="lawNote"></p><div class="card" id="laws"></div></section>
+
+  <section id="watch"><h2>What to watch next</h2><div class="card"><div class="tl" id="watchTl"></div></div></section>
+
+  <section id="sources"><h2>Sources</h2><ol class="sources" id="src"></ol>
+    <footer>A plain-language summary, not legal advice. Facts are as of the date at the top; hemp law is changing fast.</footer>
+  </section>
+</main>
+<script>
+const CAMPS={follow:"Following federal ban",own:"Keeping own rules",strict:"Already stricter",split:"Split",quiet:"No Dec statement",bill:"Bill talk"};
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const items=(box,rows)=>rows.forEach(([h,b])=>{const d=el("div","item");d.append(el("b",null,h),el("span",null,b));box.append(d)});
+const tl=(box,rows)=>rows.forEach(([d,t])=>{box.append(el("div","d",d),el("div",null,t))});
+function fmt(iso){const [y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(D=>{
+  document.getElementById("asof").textContent="As of "+fmt(D.asOf);
+  document.getElementById("headline").textContent=D.headline;
+  items(document.getElementById("bottom"),D.bottomLine);
+  items(document.getElementById("fedRules"),D.federal.rules);
+  document.getElementById("fedNote").textContent=D.federal.note;
+  tl(document.getElementById("fedTl"),D.federal.timeline);
+  const bills=document.getElementById("bills");
+  D.federal.bills.forEach(([n,w,x])=>{const d=el("div","item bill");d.append(el("b",null,n),el("div","who",w),el("span",null,x));bills.append(d)});
+  items(document.getElementById("fedMore"),D.federal.more);
+  // states
+  let camp="all";const chips=document.getElementById("stChips"),list=document.getElementById("stList"),q=document.getElementById("stSearch");
+  const mk=(k,label)=>{const b=el("button","chip"+(k==="all"?" on":""),label);b.onclick=()=>{camp=k;[...chips.children].forEach(c=>c.classList.toggle("on",c===b));draw()};chips.append(b)};
+  mk("all","All");Object.entries(CAMPS).forEach(([k,v])=>{if(D.states.some(s=>s[1]===k))mk(k,v)});
+  function draw(){list.textContent="";const s=q.value.trim().toLowerCase();
+    const rows=D.states.filter(r=>(camp==="all"||r[1]===camp)&&(!s||r[0].toLowerCase().includes(s)||r[2].toLowerCase().includes(s)));
+    if(!rows.length){list.append(el("div","muted","No match. "+"This tracker covers the states with news this month."));return}
+    rows.forEach(([n,c,t])=>{const d=el("div","item st");const left=el("div","nm",n);left.append(el("br"),el("span","tag t-"+c,CAMPS[c]));d.append(left,el("div",null,t));list.append(d)})}
+  q.oninput=draw;draw();
+  document.getElementById("stNote").textContent=D.statesNote;
+  // florida
+  document.getElementById("flLead").textContent=D.florida.lead;
+  items(document.getElementById("flPoints"),D.florida.points);
+  const dis=document.getElementById("flDisputed");dis.append(el("b",null,"Disputed claim: "),document.createTextNode(D.florida.disputed));
+  // reaction
+  document.getElementById("pollsNote").textContent=D.pollsNote;
+  const polls=document.getElementById("polls");
+  D.polls.forEach(([n,p,r])=>{const d=el("div","item");d.append(el("b",null,r),el("div","muted",n+" · paid for by "+p));polls.append(d)});
+  items(document.getElementById("against"),D.against);items(document.getElementById("for"),D.for);
+  document.getElementById("lawNote").textContent=D.lawsuitsNote;items(document.getElementById("laws"),D.lawsuits);
+  tl(document.getElementById("watchTl"),D.watch);
+  const src=document.getElementById("src");
+  D.sources.forEach(([t,u])=>{const li=el("li");const a=el("a",null,t);a.href=u;a.target="_blank";a.rel="noopener";li.append(a);src.append(li)});
+}).catch(()=>{document.getElementById("headline").textContent="Couldn't load the tracker data. Try refreshing."});
+// highlight current section in the nav
+const links=[...document.querySelectorAll("nav a")];
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section").forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>
