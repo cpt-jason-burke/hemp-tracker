@@ -7,4 +7,4 @@ A plain-language tracker of the federal and state hemp THC laws, and the public 
 | `docs/index.html` | The web page. Served by GitHub Pages from the `docs/` folder. |
 | `docs/data.json` | Everything the page shows: summary, federal law and bills, states, Florida, polls, lawsuits, what's next, sources. Update this file to refresh the tracker. |
 
-The date at the top of the page comes from `asOf` in `docs/data.json`. This is a summary, not legal advice.
+The date at the top of the page comes from `asOf` in `docs/data.json`. The "What's new" list comes from `updates` (newest first, `["Mon D", "text"]`); keep it to about the last two weeks. This is a summary, not legal advice.

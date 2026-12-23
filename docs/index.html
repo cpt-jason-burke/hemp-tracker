@@ -65,10 +65,12 @@ footer{color:var(--mute);font-size:13px;margin-top:30px}
   <p class="headline" id="headline"></p>
 </header>
 <nav><div class="in" id="nav">
-  <a href="#summary">Summary</a><a href="#federal">Federal</a><a href="#states">States</a><a href="#florida">Florida</a>
+  <a href="#news">What's new</a><a href="#summary">Summary</a><a href="#federal">Federal</a><a href="#states">States</a><a href="#florida">Florida</a>
   <a href="#reaction">Reaction</a><a href="#courts">Courts</a><a href="#watch">What's next</a><a href="#sources">Sources</a>
 </div></nav>
 <main>
+  <section id="news"><h2>What's new</h2><p class="lead">The latest changes, newest first.</p><div class="card"><div class="tl" id="newsTl"></div></div></section>
+
   <section id="summary"><h2>The short version</h2><div class="card" id="bottom"></div></section>
 
   <section id="federal"><h2>Federal</h2>
@@ -118,6 +120,7 @@ function fmt(iso){const [y,m,d]=iso.split("-").map(Number);return new Date(y,m-1
 fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(D=>{
   document.getElementById("asof").textContent="As of "+fmt(D.asOf);
   document.getElementById("headline").textContent=D.headline;
+  tl(document.getElementById("newsTl"),D.updates||[]);
   items(document.getElementById("bottom"),D.bottomLine);
   items(document.getElementById("fedRules"),D.federal.rules);
   document.getElementById("fedNote").textContent=D.federal.note;

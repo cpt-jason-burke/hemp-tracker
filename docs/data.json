@@ -1,18 +1,18 @@
 {
-  "asOf": "2026-12-16",
-  "headline": "The federal hemp THC ban took effect December 11, 2026. Most THC gummies, drinks, vapes and THCA flower sold as \"hemp\" are now federally illegal.",
+  "asOf": "2026-12-23",
+  "headline": "The federal hemp THC ban took effect December 11, 2026, and Congress's new Farm Bill keeps it. Most THC gummies, drinks, vapes and THCA flower sold as \"hemp\" are now federally illegal.",
   "bottomLine": [
     [
       "Federal",
-      "Anything over 0.4 mg total THC per container is now treated as marijuana. Seven bills to delay, repeal or regulate instead are stuck in committee."
+      "Anything over 0.4 mg total THC per container is now treated as marijuana. The new Farm Bill keeps that limit, and seven bills to delay, repeal or regulate instead are stuck in committee."
     ],
     [
       "Florida",
-      "The state is enforcing the federal line with stop-sale orders and fines. Its own 21+ and packaging rules still apply."
+      "The state says it will enforce the federal line with stop-sale orders and fines. Hemp businesses sued on Dec 16 to stop that; no ruling yet."
     ],
     [
       "States are split",
-      "Texas, Kentucky, Colorado, Minnesota, New York, Oregon and Tennessee keep their own hemp rules. California, Ohio, Illinois and Missouri were already stricter."
+      "At least 18 states, including Texas, Kentucky, Georgia, West Virginia, Colorado and New York, keep their own hemp rules. Florida, Louisiana and North Dakota told sellers to follow federal law."
     ],
     [
       "Backlash",
@@ -20,7 +20,7 @@
     ],
     [
       "Next fight",
-      "Congress passed a funding bill through March 19 with no hemp fix, so the ban stays at least until the new Congress acts. Texas (Jan 12) and Florida (March) sessions are next."
+      "The government must answer the Texas lawsuit by Dec 30. Congress returns Jan 3, the Texas Legislature Jan 12 and Florida's in March."
     ]
   ],
   "federal": {
@@ -71,6 +71,14 @@
       [
         "Dec 2026",
         "Senate passed a clean stopgap through March 19, 2027 (82 votes) with no hemp delay; Sen. Klobuchar's plan to attach the Hemp Guardrails Act fell through"
+      ],
+      [
+        "Dec 18, 2026",
+        "Senate passed the 2026 Farm Bill 88-9 with the ban intact; Sen. Rand Paul's state opt-out amendment got no vote"
+      ],
+      [
+        "Dec 23, 2026",
+        "President Trump scheduled to sign the Farm Bill"
       ]
     ],
     "bills": [
@@ -113,23 +121,32 @@
     "more": [
       [
         "Farm Bill",
-        "The House passed a Farm Bill hours after the ban took effect. It eases testing for fiber and grain growers but leaves the 0.4 mg cap alone. Reps. Barr and Burchett have floated it as a future vehicle to reverse the ban."
+        "Passed the House 376-43 and the Senate 88-9 (Dec 18). It sets a 0.3% total THC limit for hemp plants, eases testing for industrial hemp growers, and leaves the 0.4 mg product cap alone. Marijuana Moment reported a drafting error that, read literally, treats crops at or under 1% total THC as negligent violations, the reverse of what was intended; no fix has been announced."
       ],
       [
         "Agencies",
-        "The FDA's list of allowed cannabinoids and its definition of a \"container\" were due February 10, 2026 and still haven't been published. How hard the DEA and FDA will enforce is unclear."
+        "The DEA says the ban creates no new enforcement program; it will treat over-limit products like other Schedule I drugs and work with local police. The FDA's list of allowed cannabinoids and its definition of a \"container\" were due February 10, 2026 and still haven't been published."
       ],
       [
         "White House",
-        "A June 24 letter asked Congress to revise or delay the ban. In late November it asked Congress to protect non-intoxicating full-spectrum CBD. Rep. Comer has asked President Trump for an executive order delaying the ban; none had been issued as of December 15."
+        "A June 24 letter asked Congress to revise or delay the ban, and in late November it asked Congress to protect full-spectrum CBD. Rep. Comer has asked President Trump for an executive order delaying the ban; none has been issued."
+      ],
+      [
+        "Next Congress",
+        "Sen. Rand Paul says he is talking with Democrats about a bill to reverse the ban. Sen. Klobuchar says she'll keep pushing the Hemp Guardrails Act."
       ]
     ]
   },
   "states": [
     [
+      "Delaware",
+      "follow",
+      "Its 10 mg drink law (HB 373) shut itself off on Dec 11 when the federal ban started"
+    ],
+    [
       "Florida",
       "follow",
-      "Dec 4 notice: over-limit products are \"adulterated\" from Dec 11; stop-sale orders and fines up to $5,000 per violation"
+      "Dec 4 notice: over-limit products are \"adulterated\" from Dec 11; stop-sale orders and fines up to $5,000 per violation. Businesses sued Dec 16"
     ],
     [
       "Louisiana",
@@ -142,29 +159,14 @@
       "THC drinks moved to cannabis stores only on Dec 11"
     ],
     [
+      "North Dakota",
+      "follow",
+      "State officials told retailers to follow federal law and pull banned products"
+    ],
+    [
       "Rhode Island",
       "follow",
       "Only products at or under 0.4 mg per container since Dec 11"
-    ],
-    [
-      "Delaware",
-      "follow",
-      "Its 10 mg drink law (HB 373) shut itself off on Dec 11 when the federal ban started"
-    ],
-    [
-      "Texas",
-      "own",
-      "State rules stay; Austin, Dallas and Fort Worth police enforce state law only. State rules since Jul 31, 2026 ban most smokable THCA flower; 21+ under Gov. Abbott's Sep 2025 order; license fees up to $10,000"
-    ],
-    [
-      "Kentucky",
-      "own",
-      "Gov. Beshear's Dec 11 executive order keeps in-state hemp sales legal under state permits"
-    ],
-    [
-      "Indiana",
-      "split",
-      "Alcohol and Tobacco Commission won't enforce the federal ban; AG Rokita's office says it will act anyway"
     ],
     [
       "Colorado",
@@ -172,14 +174,54 @@
       "Keeps its own hemp rules; Gov. Polis criticized the ban"
     ],
     [
+      "Connecticut",
+      "own",
+      "Dec 4 guidance: licensed businesses can keep selling THC drinks under state rules, including in liquor stores"
+    ],
+    [
+      "Georgia",
+      "own",
+      "Agriculture Commissioner Tyler Harper said Dec 14 the state won't enforce the federal ban and keeps its own rules (21+, drinks capped at 10 mg)"
+    ],
+    [
+      "Hawaii",
+      "own",
+      "Dec 11: Health Department keeps regulating under state law; gummies and drinks allowed, THCA flower and vapes still banned"
+    ],
+    [
+      "Kentucky",
+      "own",
+      "Gov. Beshear's Dec 11 executive order keeps in-state hemp sales legal under state permits"
+    ],
+    [
+      "Maryland",
+      "own",
+      "Dec 21: Cannabis Administration reversed November guidance; dispensaries can sell state-compliant hemp again"
+    ],
+    [
       "Minnesota",
       "own",
       "Lower-potency hemp edibles and THC seltzers stay legal under state license"
     ],
     [
+      "Montana",
+      "own",
+      "State limits stay (0.5 mg per serving, 2 mg per package); Dec guidance warns some products no longer qualify federally"
+    ],
+    [
+      "New Mexico",
+      "own",
+      "Dec 10 advisory: state hemp rules stay in effect"
+    ],
+    [
       "New York",
       "own",
       "Keeps its Cannabinoid Hemp Program; drinks up to 1 mg"
+    ],
+    [
+      "North Carolina",
+      "own",
+      "State police say federal changes don't alter state law (0.3% delta-9). House skipped a vote on HB 328, a state hemp ban, Dec 16"
     ],
     [
       "Oregon",
@@ -192,14 +234,29 @@
       "Hemp moved under the Alcoholic Beverage Commission Jan 1, 2026; 1,300+ licensed sellers"
     ],
     [
+      "Texas",
+      "own",
+      "Health and alcohol regulators said Dec 10 they keep enforcing state law; Lt. Gov. Patrick asked them Dec 21 to match federal law and revoke violators' licenses. State rules ban most smokable THCA flower; 21+"
+    ],
+    [
+      "Vermont",
+      "own",
+      "Cannabis Control Board is building an in-state hemp market under a 2026 law; rules still needed"
+    ],
+    [
+      "West Virginia",
+      "own",
+      "AG John McCuskey's Dec 21 opinion: the state can keep issuing permits for federally banned hemp products; the agriculture department says it will"
+    ],
+    [
+      "Indiana",
+      "split",
+      "Alcohol and Tobacco Commission won't enforce the federal ban; AG Rokita says his office is going after retailers anyway"
+    ],
+    [
       "California",
       "strict",
       "AB 8 (effective Jan 1, 2026) bans hemp THC in food, drinks and smokables; licensed cannabis stores only"
-    ],
-    [
-      "Ohio",
-      "strict",
-      "SB 56 (Mar 20, 2026) moved anything over 0.4 mg into marijuana dispensaries"
     ],
     [
       "Illinois",
@@ -212,24 +269,24 @@
       "HB 2641 (Nov 12, 2026) treats intoxicating hemp as marijuana; AG says THC drinks no longer exempt"
     ],
     [
-      "Virginia",
-      "strict",
-      "2 mg per package cap; a federal lawsuit is pending"
-    ],
-    [
       "New Hampshire",
       "strict",
       "Stricter THC limit starts Jan 1, 2027"
     ],
     [
-      "Alabama",
-      "quiet",
-      "21+, drinks capped at 10 mg; no December statement"
+      "Ohio",
+      "strict",
+      "SB 56 (Mar 20, 2026) moved anything over 0.4 mg into marijuana dispensaries"
     ],
     [
-      "Georgia",
-      "quiet",
-      "21+, drinks capped at 10 mg; no December statement"
+      "Virginia",
+      "strict",
+      "2 mg per package cap; a federal lawsuit is pending"
+    ],
+    [
+      "Maine",
+      "bill",
+      "Rep. David Boyer filed emergency legislation to keep hemp products made and sold in-state"
     ],
     [
       "Wisconsin",
@@ -237,18 +294,22 @@
       "Incoming Senate Democrats are weighing a state fix for hemp businesses"
     ],
     [
-      "Maine",
-      "bill",
-      "Bill filed to cut state hemp rules loose from federal law"
+      "Alabama",
+      "quiet",
+      "21+, drinks capped at 10 mg; no December statement"
     ]
   ],
-  "statesNote": "No official December position was found for Arkansas, Connecticut, Idaho, Michigan, Montana, North Carolina, North Dakota, Pennsylvania, South Carolina or Wyoming. Pennsylvania has no hemp drink law but bars the drinks from liquor-licensed businesses. Keeping state rules doesn't protect a business from federal enforcement or interstate shipping limits.",
+  "statesNote": "No official December position was found for Alabama, Arkansas, Idaho, Michigan, Pennsylvania, South Carolina or Wyoming. Pennsylvania has no hemp drink law but bars the drinks from liquor-licensed businesses. Keeping state rules doesn't protect a business from federal enforcement or interstate shipping limits.",
   "florida": {
-    "lead": "Florida is enforcing the federal line: since December 11, hemp products over 0.4 mg total THC per container are treated as \"adulterated\" and can be pulled from shelves.",
+    "lead": "Florida says it is enforcing the federal line: since December 11, hemp products over 0.4 mg total THC per container are treated as \"adulterated\" and can be pulled from shelves. Hemp businesses are suing to stop that.",
     "points": [
       [
         "The enforcement notice",
-        "The Department of Agriculture and Consumer Services told food businesses on December 4 that stop-sale orders and fines may be issued. Existing rules allow fines up to $5,000 per violation and permit suspension. As of December 15, no reports confirm orders were actually issued."
+        "The Department of Agriculture and Consumer Services told food businesses on December 4 that stop-sale orders and fines may be issued. Existing rules allow fines up to $5,000 per violation and permit suspension. As of December 23, no news report confirms orders were actually issued."
+      ],
+      [
+        "The lawsuit",
+        "On Dec 16, the Florida Healthy Alternatives Association and four businesses sued Commissioner Wilton Simpson in Broward County, arguing the state can't enforce a federal limit the Legislature never adopted. They want a temporary order blocking enforcement. Simpson said they \"have a pretty big federal problem.\" No hearing date has been reported."
       ],
       [
         "Florida's own rules (still in force)",
@@ -302,7 +363,7 @@
   "against": [
     [
       "Hemp businesses and farmers",
-      "Say 95% of products are wiped out; Florida and Texas shops report layoffs and fire sales."
+      "Say 95% of products are wiped out. Kentucky's Cornbread Hemp cut 40 jobs, about 40% of its staff; North Carolina shops report losing card processing and going cash-only."
     ],
     [
       "Retail and delivery",
@@ -346,7 +407,11 @@
   "lawsuits": [
     [
       "Hemp businesses v. federal ban (Lubbock, TX)",
-      "Emergency block denied Dec 10; request for a longer injunction still pending"
+      "Emergency block denied Dec 10. The businesses asked the judge to reconsider Dec 17, seeking a pause only until the FDA publishes its overdue lists; the government must respond by Dec 30"
+    ],
+    [
+      "Florida hemp businesses v. Simpson (Broward County)",
+      "Filed Dec 16 to stop Florida enforcing the federal limit under state law; no ruling yet"
     ],
     [
       "Bluestar Operations v. DEA (4th Cir.)",
@@ -358,7 +423,7 @@
     ],
     [
       "Illinois hemp rules",
-      "Judge denied a pause Nov 19; hearing set for Dec 15"
+      "Judge denied a pause Nov 19; preliminary injunction still pending, no ruling reported after the Dec 15 hearing"
     ],
     [
       "Virginia 2 mg cap",
@@ -371,6 +436,10 @@
   ],
   "lawsuitsNote": "No court has blocked the federal ban. No hemp ballot measure was found; the industry is lobbying instead.",
   "watch": [
+    [
+      "Dec 30, 2026",
+      "Government's deadline to answer the Texas hemp businesses' request to reconsider"
+    ],
     [
       "Any day",
       "Whether President Trump issues an executive order delaying enforcement, as Rep. Comer asked"
@@ -397,6 +466,66 @@
     ]
   ],
   "sources": [
+    [
+      "Cannabis Business Times: Senate passes the Farm Bill",
+      "https://www.cannabisbusinesstimes.com/hemp/news/16582344/senate-passes-2026-farm-bill-without-rescue-plan-for-hemp-thc-products"
+    ],
+    [
+      "Marijuana Herald: Trump set to sign the Farm Bill Dec 23",
+      "https://themarijuanaherald.com/2026/12/president-trump-expected-to-sign-farm-bill-today-easing-federal-hemp-testing-and-licensing-requirements/"
+    ],
+    [
+      "Marijuana Moment: Farm Bill hemp drafting error",
+      "https://www.marijuanamoment.net/farm-bill-headed-toward-trumps-desk-contains-apparent-hemp-drafting-error-that-writes-key-farmer-protection-backwards/"
+    ],
+    [
+      "Marijuana Moment: DEA on enforcement",
+      "https://www.marijuanamoment.net/dea-says-federal-hemp-thc-ban-creates-no-separate-inspection-or-enforcement-framework-as-questions-linger-over-crackdown/"
+    ],
+    [
+      "Marijuana Moment: Texas businesses ask judge to reconsider",
+      "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/"
+    ],
+    [
+      "Beard Bros Pharms: Dec 30 response deadline",
+      "https://beardbrospharms.com/judge-orders-government-to-answer-renewed-federal-hemp-ban-challenge/"
+    ],
+    [
+      "Florida Phoenix: Florida hemp companies sue the state",
+      "https://floridaphoenix.com/2026/12/17/florida-hemp-companies-file-lawsuit-against-state-for-enforcing-federal-ban/"
+    ],
+    [
+      "FOX 13: Florida lawsuit details",
+      "https://www.fox13news.com/news/florida-hemp-lawsuit-businesses-fight-bring-back-thc-drinks"
+    ],
+    [
+      "Texas Lt. Governor: Patrick statement Dec 21",
+      "https://www.ltgov.texas.gov/2026/12/21/lt-gov-dan-patrick-claims-victory-and-praises-federal-thc-ban/"
+    ],
+    [
+      "Marijuana Herald: West Virginia AG opinion",
+      "https://themarijuanaherald.com/2026/12/west-virginia-hemp-thc/"
+    ],
+    [
+      "Marijuana Herald: 20 states keeping their own hemp laws",
+      "https://themarijuanaherald.com/2026/12/at-least-20-states-are-maintaining-their-own-hemp-laws-despite-federal-thc-ban/"
+    ],
+    [
+      "Stateline: confusion as states try to protect hemp",
+      "https://stateline.org/2026/12/22/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/"
+    ],
+    [
+      "NC Newsline: North Carolina after the ban",
+      "https://ncnewsline.com/2026/12/17/as-north-carolina-considers-legalizing-marijuana-hemp-businesses-look-for-clarity-after-federal-ban/"
+    ],
+    [
+      "Spectrum News: Cornbread Hemp layoffs",
+      "https://spectrumnews1.com/ky/louisville/news/2026/12/22/cornbread-hemp-cuts-staff-amid-federal-ban"
+    ],
+    [
+      "Marijuana Moment: Dec 23 newsletter",
+      "https://www.marijuanamoment.net/feds-announce-medicare-cannabis-coverage-plan-newsletter-december-23-2026/"
+    ],
     [
       "Hemp Law Group: federal status and bill list",
       "https://www.hemplawgroup.com/news/federal-hemp-ban-2026-where-things-stand"
@@ -472,6 +601,44 @@
     [
       "Marijuana Moment: NuggMD poll",
       "https://www.marijuanamoment.net/4-in-5-marijuana-consumers-oppose-hemp-thc-ban-trump-signed-ahead-of-rescheduling-and-cbd-access-order-poll-shows/"
+    ]
+  ],
+  "updates": [
+    [
+      "Dec 23",
+      "President Trump was scheduled to sign the 2026 Farm Bill at Mar-a-Lago this afternoon. It keeps the 0.4 mg cap."
+    ],
+    [
+      "Dec 23",
+      "At least 18 states have said they'll keep running their own hemp programs, per a Marijuana Herald roundup. Maryland reversed course on Dec 21 and will let dispensaries sell state-compliant hemp again."
+    ],
+    [
+      "Dec 21",
+      "West Virginia's attorney general said in a formal opinion that the state can keep issuing permits for hemp products that are now federally banned."
+    ],
+    [
+      "Dec 21",
+      "Texas Lt. Gov. Dan Patrick asked state health and alcohol regulators to match the federal ban and revoke the licenses of businesses that break it. Those agencies said Dec 10 they'd keep enforcing state law."
+    ],
+    [
+      "Dec 18",
+      "The Senate passed the 2026 Farm Bill 88-9. It writes the total THC rule into the hemp definition and leaves the ban alone; no hemp amendments got a vote."
+    ],
+    [
+      "Dec 18",
+      "A federal judge in Lubbock ordered the government to answer the hemp businesses' request to reconsider by Dec 30."
+    ],
+    [
+      "Dec 17",
+      "Marijuana Moment reported an apparent drafting error in the Farm Bill's hemp section that reverses a protection for farmers whose crops test slightly hot."
+    ],
+    [
+      "Dec 16",
+      "Florida hemp businesses sued the state agriculture department in Broward County to stop it enforcing the federal limit under state law."
+    ],
+    [
+      "Dec 16",
+      "North Carolina's House didn't vote on HB 328 as scheduled, which would have banned intoxicating hemp in the state."
     ]
   ]
 }
