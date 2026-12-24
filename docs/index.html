@@ -66,7 +66,7 @@ footer{color:var(--mute);font-size:13px;margin-top:30px}
 </header>
 <nav><div class="in" id="nav">
   <a href="#news">What's new</a><a href="#summary">Summary</a><a href="#federal">Federal</a><a href="#states">States</a><a href="#florida">Florida</a>
-  <a href="#reaction">Reaction</a><a href="#courts">Courts</a><a href="#watch">What's next</a><a href="#sources">Sources</a>
+  <a href="#reaction">Reaction</a><a href="#courts">Courts</a><a href="#marijuana">Marijuana</a><a href="#watch">What's next</a><a href="#sources">Sources</a>
 </div></nav>
 <main>
   <section id="news"><h2>What's new</h2><p class="lead">The latest changes, newest first.</p><div class="card"><div class="tl" id="newsTl"></div></div></section>
@@ -104,6 +104,11 @@ footer{color:var(--mute);font-size:13px;margin-top:30px}
   </section>
 
   <section id="courts"><h2>Lawsuits</h2><p class="lead" id="lawNote"></p><div class="card" id="laws"></div></section>
+
+  <section id="marijuana"><h2>Marijuana</h2><p class="lead" id="mjLead"></p>
+    <div class="card"><h3 style="margin-top:0">Federal</h3><div id="mjFed"></div></div>
+    <div class="card"><h3 style="margin-top:0">States</h3><div id="mjStates"></div></div>
+  </section>
 
   <section id="watch"><h2>What to watch next</h2><div class="card"><div class="tl" id="watchTl"></div></div></section>
 
@@ -148,6 +153,7 @@ fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(D=>{
   D.polls.forEach(([n,p,r])=>{const d=el("div","item");d.append(el("b",null,r),el("div","muted",n+" · paid for by "+p));polls.append(d)});
   items(document.getElementById("against"),D.against);items(document.getElementById("for"),D.for);
   document.getElementById("lawNote").textContent=D.lawsuitsNote;items(document.getElementById("laws"),D.lawsuits);
+  if(D.marijuana){document.getElementById("mjLead").textContent=D.marijuana.lead;items(document.getElementById("mjFed"),D.marijuana.federal);items(document.getElementById("mjStates"),D.marijuana.states)}
   tl(document.getElementById("watchTl"),D.watch);
   const src=document.getElementById("src");
   D.sources.forEach(([t,u])=>{const li=el("li");const a=el("a",null,t);a.href=u;a.target="_blank";a.rel="noopener";li.append(a);src.append(li)});

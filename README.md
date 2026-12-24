@@ -1,6 +1,6 @@
 # Hemp Ban Tracker
 
-A plain-language tracker of the federal and state hemp THC laws, and the public reaction to them. Made to share with family: one page, works on a phone, no sign-in.
+A plain-language tracker of the federal and state hemp THC laws, and the public reaction to them. Covers hemp first, plus wider marijuana law news, updated twice a day. Made to share with family: one page, works on a phone, no sign-in.
 
 | Path | What it is |
 | --- | --- |

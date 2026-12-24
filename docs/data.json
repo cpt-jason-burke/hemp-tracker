@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "headline": "The federal hemp THC ban took effect December 11, 2026, and the new Farm Bill President Trump signed December 23 keeps it. Most THC gummies, drinks, vapes and THCA flower sold as \"hemp\" are now federally illegal.",
   "bottomLine": [
     [
@@ -125,7 +125,7 @@
       ],
       [
         "Agencies",
-        "The DEA says the ban creates no new enforcement program; it will treat over-limit products like other Schedule I drugs and work with local police. The FDA's list of allowed cannabinoids and its definition of a \"container\" were due February 10, 2026 and still haven't been published."
+        "The DEA says the ban creates no new enforcement program; it will treat over-limit products like other Schedule I drugs and work with local police. The FDA's list of allowed cannabinoids and its definition of a \"container\" were due February 10, 2026 and still haven't been published. USDA pushed back its rule requiring tests at DEA-registered labs to Dec 31, 2027."
       ],
       [
         "White House",
@@ -463,9 +463,33 @@
     [
       "March 2027",
       "Florida's 2027 session; industry wants a carve-out or tiered licenses"
+    ],
+    [
+      "Jun 1, 2027",
+      "Medicare's LEAD model adds medical marijuana products"
     ]
   ],
   "sources": [
+    [
+      "Marijuana Moment: Dec 24 newsletter",
+      "https://www.marijuanamoment.net/trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newsletter-december-24-2026/"
+    ],
+    [
+      "Marijuana Moment: DEA judge keeps non-medical marijuana in Schedule I",
+      "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
+    ],
+    [
+      "Marijuana Moment: Medicare to cover medical marijuana",
+      "https://www.marijuanamoment.net/medicare-patients-could-get-up-to-500-a-year-in-medical-marijuana-and-hemp-products-from-doctors-under-expanded-program-feds-confirm/"
+    ],
+    [
+      "Marijuana Moment: Dec 21 newsletter",
+      "https://www.marijuanamoment.net/dea-judges-cannabis-rescheduling-recommendation-is-in-newsletter-december-21-2026/"
+    ],
+    [
+      "NORML: states that may legalize in 2027 (advocacy group)",
+      "https://norml.org/blog/2026/12/23/2027-could-be-a-landmark-year-for-cannabis-legalization"
+    ],
     [
       "Yahoo News: Trump signs the farm bill",
       "https://www.yahoo.com/news/politics/articles/trump-signs-1-4-trillion-221117230.html"
@@ -609,6 +633,14 @@
   ],
   "updates": [
     [
+      "Dec 24",
+      "Farm Bill follow-up: an industry group says it will press Congress for a technical fix to the hemp drafting error. USDA again delayed the rule requiring hemp tests at DEA-registered labs, now to Dec 31, 2027."
+    ],
+    [
+      "Dec 24",
+      "New on the tracker: a Marijuana section covering the wider marijuana law news, with hemp still first."
+    ],
+    [
       "Dec 23",
       "President Trump signed the 2026 Farm Bill at Mar-a-Lago. It writes the total THC rule into the hemp definition and keeps the 0.4 mg cap, so the ban stays in place."
     ],
@@ -619,6 +651,10 @@
     [
       "Dec 23",
       "At least 18 states have said they'll keep running their own hemp programs, per a Marijuana Herald roundup. Maryland reversed course on Dec 21 and will let dispensaries sell state-compliant hemp again."
+    ],
+    [
+      "Dec 22",
+      "Marijuana: Medicare's new LEAD model will cover state-licensed medical marijuana products from June 1, 2027, alongside hemp, up to $500 a year per patient."
     ],
     [
       "Dec 21",
@@ -637,6 +673,10 @@
       "A federal judge in Lubbock ordered the government to answer the hemp businesses' request to reconsider by Dec 30."
     ],
     [
+      "Dec 18",
+      "Marijuana: a DEA judge recommended keeping non-medical marijuana in Schedule I. The DEA Administrator makes the final decision."
+    ],
+    [
       "Dec 17",
       "Marijuana Moment reported an apparent drafting error in the Farm Bill's hemp section that reverses a protection for farmers whose crops test slightly hot."
     ],
@@ -648,5 +688,56 @@
       "Dec 16",
       "North Carolina's House didn't vote on HB 328 as scheduled, which would have banned intoxicating hemp in the state."
     ]
-  ]
+  ],
+  "marijuana": {
+    "lead": "Hemp is this tracker's main focus. This section follows the wider marijuana law news, federal and state.",
+    "federal": [
+      [
+        "Where marijuana stands",
+        "Since an April 2026 order by Attorney General Todd Blanche, state-licensed medical marijuana and FDA-approved products are in Schedule III. All other marijuana is still Schedule I."
+      ],
+      [
+        "DEA judge says no (Dec 18)",
+        "Chief Administrative Law Judge Derek Julius recommended keeping non-medical marijuana in Schedule I, finding the government didn't prove its case. Parties have 20 days to object; DEA Administrator Terrance Cole makes the final call. Lawsuits over rescheduling are combined at the D.C. Circuit."
+      ],
+      [
+        "Medicare (Dec 22)",
+        "CMS's LEAD model lets participating doctors provide up to $500 a year in hemp products, and from June 1, 2027, state-licensed medical marijuana products. No smoked or vaped products, and no dispensary reimbursement."
+      ],
+      [
+        "DEA registration",
+        "California regulators say the DEA won't register any state medical marijuana business until medical and recreational operations are kept separate enough."
+      ],
+      [
+        "Taxes",
+        "IRS guidance lets medical cannabis businesses take ordinary business deductions for all of 2026, but not earlier years."
+      ]
+    ],
+    "states": [
+      [
+        "Indiana",
+        "Gov. Mike Braun said Dec 21 he would sign a medical marijuana bill."
+      ],
+      [
+        "North Carolina",
+        "The governor's Advisory Council on Cannabis recommended Dec 16 an adults-only market run like the state's ABC liquor stores. Speaker-elect Robert Reives says a bill could move next summer at the earliest."
+      ],
+      [
+        "2027 legalization push",
+        "NORML (an advocacy group) expects Pennsylvania, Wisconsin, New Hampshire, Texas, North Carolina, Iowa and Kansas to consider legalization in 2027. An Iowa state senator says a bill has \"no way\" of passing the Senate there."
+      ],
+      [
+        "Michigan",
+        "Gov. Whitmer plans to sign a bill letting regulators run a marijuana testing reference lab."
+      ],
+      [
+        "New Jersey",
+        "Gov. Mikie Sherrill signed changes to cannabis industry rules Dec 17."
+      ],
+      [
+        "Massachusetts",
+        "Voters rejected a November 2026 ballot measure to repeal legal marijuana by more than 3 to 1."
+      ]
+    ]
+  }
 }
